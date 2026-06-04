@@ -1,0 +1,36 @@
+{
+  "name": "Avios Theme Helpers",
+  "slug": "avios-theme-helpers-plugin",
+  "version": "1.0.6",
+  "author": "Avios Studio",
+  "description": "Houses the `content_entries(type_slug, limit)` Twig helper used by the avios theme home page. Lives in a plugin (not core) so CMS self-updates don't clobber it.",
+  "requires_cms_version": "1.1.0",
+  "requires_php": "8.1",
+  "tested_up_to": "1.1.39",
+  "category": "theme-support",
+  "tags": [
+    "avios",
+    "twig",
+    "helper"
+  ],
+  "main_class": "AviosThemeHelpersPlugin\\AviosThemeHelpersServiceProvider",
+  "enabled_by_default": true,
+  "capabilities": [
+    "database.read",
+    "user.read",
+    "frontend.render"
+  ],
+  "load": {
+    "public": true,
+    "admin": false,
+    "cli": true
+  },
+  "autoload": {
+    "psr4": {
+      "AviosThemeHelpersPlugin\\": "src/"
+    }
+  },
+  "homepage": "https://github.com/struxa/Avios-Theme-Helpers-plugin",
+  "repository_url": "https://github.com/struxa/Avios-Theme-Helpers-plugin",
+  "support_url": "https://github.com/struxa/Avios-Theme-Helpers-plugin/issues"
+}
